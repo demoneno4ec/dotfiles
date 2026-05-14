@@ -28,3 +28,6 @@ end
 
 # local untracked staff
 [ -e ~/.localrc ]; and . ~/.localrc
+
+# Изменить поведение alt+backspace, чтобы удаляло до спецсимвола, не до пробела
+bind \e\x7f backward-kill-path-component
